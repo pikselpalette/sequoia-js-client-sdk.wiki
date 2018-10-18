@@ -1,5 +1,3 @@
-# Roadmap
-
 An overview of what Piksel is looking to change and improve in the SDK.
 
 This is a living document, and will evolve as priorities change.
